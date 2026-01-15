@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fatima Bangalan Portfolio</title>
+  <style>
+    /* ===== Global Styles ===== */
+    body {
+      margin: 0;
+      font-family: 'Arial', sans-serif;
+      line-height: 1.6;
+      color: #111827;
+      background: #f4f6f8;
+      overflow-x: hidden;
+    }
+    h2, h3 {
+      color: #0a1f44;
+    }
+    a { text-decoration: none; }
+
+    /* ===== Header ===== */
+    header {
+      background: linear-gradient(120deg, #0a1f44, #1f2937, #1f7a5c);
+      background-size: 300% 300%;
+      animation: gradientMove 10s ease infinite;
+      color: #ffffff;
+      padding: 90px 20px;
+      text-align: center;
+      position: relative;
+    }
+    @keyframes gradientMove {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+    header h1 { font-size: 48px; margin-bottom: 10px; animation: fadeDown 1.2s ease; }
+    header p { font-size: 22px; opacity: 0.95; animation: fadeUp 1.4s ease; }
+
+    @keyframes fadeDown {
+      from { opacity: 0; transform: translateY(-20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* ===== Sections ===== */
+    section {
+      max-width: 1100px;
+      margin: auto;
+      padding: 60px 20px;
+    }
+    h2 {
+      margin-bottom: 30px;
+      border-left: 6px solid #1f7a5c;
+      padding-left: 14px;
+      font-size: 28px;
+    }
+    .reveal { opacity: 0; transform: translateY(40px); transition: all 0.8s ease; }
+    .reveal.active { opacity: 1; transform: translateY(0); }
+
+    /* ===== Cards ===== */
+    .card {
+      background: #ffffff;
+      padding: 30px;
+      border-radius: 16px;
+      box-shadow: 0 15px 35px rgba(15, 23, 42, 0.1);
+      margin-bottom: 30px;
+      transition: transform 0.4s ease, box-shadow 0.4s ease;
+    }
+    .card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 25px 50px rgba(15, 23, 42, 0.18);
+    }
+
+    /* ===== CTA Buttons ===== */
+    .cta-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 14px 30px;
+      border-radius: 30px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: transform 0.3s ease, background 0.3s ease;
+    }
+    .cta-linkedin { background: #1f7a5c; color: #ffffff; }
+    .cta-resume { background: #0a1f44; color: #ffffff; }
+    .cta-btn:hover { transform: scale(1.08); }
+
+    /* ===== Tools & Logos ===== */
+    .logos {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 25px;
+      justify-content: center;
+      margin-top: 30px;
+    }
+    .logo {
+      background: #ffffff;
+      padding: 20px 30px;
+      border-radius: 14px;
+      font-weight: 600;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      animation: float 5s ease-in-out infinite;
+      transition: transform 0.3s ease;
+    }
+    .logo:hover { transform: translateY(-6px) scale(1.05); }
+    @keyframes float {
+      0%,100% { transform: translateY(0); }
+      50% { transform: translateY(-10px); }
+    }
+
+    /* ===== Skills & Lists ===== */
+    .skills ul, .tools ul {
+      list-style-type: disc;
+      padding-left: 25px;
+      margin-bottom: 20px;
+    }
+    .skills li, .tools li { margin-bottom: 10px; font-size: 16px; }
+
+    /* ===== CTA Section ===== */
+    .cta {
+      background: linear-gradient(135deg, #1f7a5c, #0a1f44);
+      color: #ffffff;
+      padding: 70px 20px;
+      text-align: center;
+      border-radius: 20px;
+      margin-top: 40px;
+      animation: gradientMove 10s ease infinite;
+    }
+    .cta a {
+      margin-top: 20px;
+      display: inline-block;
+      padding: 18px 40px;
+      background: #ffffff;
+      color: #0a1f44;
+      border-radius: 30px;
+      font-weight: 700;
+      text-decoration: none;
+      transition: transform 0.3s ease;
+    }
+    .cta a:hover { transform: scale(1.1); }
+
+    /* ===== Footer ===== */
+    footer {
+      background: #0a1f44;
+      color: #e5e7eb;
+      text-align: center;
+      padding: 40px 20px;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>Fatima Bangalan</h1>
+    <p>Business Analyst & Workforce Management Professional</p>
+    <div style="margin-top:25px; display:flex; justify-content:center; gap:15px; flex-wrap:wrap;">
+      <a href="https://www.linkedin.com" target="_blank" class="cta-btn cta-linkedin">🔗 LinkedIn</a>
+      <a href="#" class="cta-btn cta-resume">📄 Resume</a>
+    </div>
+  </header>
+
+  <!-- Professional Summary -->
+  <section class="summary reveal">
+    <h2>Professional Summary</h2>
+    <p>Business Intelligence and Workforce Management professional with over 2 years of experience in Workforce Management and Real-Time Operations, including 1 year and 3 months as a Business Intelligence Associate focused on data analysis and dashboard reporting. Supported by 3+ years of customer service experience, with a proven ability to convert operational data into actionable insights, manage intraday staffing, and collaborate with operations to consistently meet service levels and client expectations.</p>
+  </section>
+
+  <!-- Experience -->
+  <section class="experience reveal">
+    <h2>Professional Experience</h2>
+    <div class="card">
+      <h3>Concentrix Philippines - Business Intelligence Associate</h3>
+      <span>September 2024 – December 2025</span>
+      <ul>
+        <li>Develop and maintain interactive dashboards using Domo to track operational and performance metrics</li>
+        <li>Analyze large datasets to provide actionable insights for leadership and clients</li>
+        <li>Support strategic planning through performance trend analysis and reporting</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Associate Real-Time Analyst</h3>
+      <span>November 2023 – September 2024</span>
+      <ul>
+        <li>Monitored real-time queues, staffing, and KPIs to ensure service level compliance</li>
+        <li>Provided proactive staffing recommendations aligned with forecasted and real-time volume</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Tools & Technology -->
+  <section class="tools reveal">
+    <h2>Tools & Technology</h2>
+    <div class="logos">
+      <div class="logo">📊 Domo</div>
+      <div class="logo">📈 Tableau</div>
+      <div class="logo">⏱ NICE IEX</div>
+      <div class="logo">☎ Genesys</div>
+      <div class="logo">🧮 Excel</div>
+    </div>
+    <h3>Business Intelligence & Workforce Tools</h3>
+    <p>Domo, NICE IEX, Verint, CMS, GCXI, Genesys, Amazon Connect</p>
+    <h3>Analytics & Reporting</h3>
+    <p>Tableau, Qualtrics</p>
+    <h3>Communication & Collaboration</h3>
+    <p>Microsoft Teams, Slack, Outlook, Zoom, RingCentral</p>
+    <h3>Productivity & Design</h3>
+    <p>Microsoft Office Suite, Canva</p>
+    <h3>Other Tools</h3>
+    <p>WebStation, Jibble, Cpanel, Savvy Time, Quick Connect, WhatsApp, Roundcube Webmail</p>
+  </section>
+
+  <!-- Core Skills & Strengths -->
+  <section class="skills reveal">
+    <h2>Core Skills & Competencies</h2>
+    <ul>
+      <li>Business Intelligence & Dashboard Development</li>
+      <li>Workforce Management & Real-Time Monitoring</li>
+      <li>Data Analysis & Performance Reporting</li>
+      <li>Intraday Staffing & Schedule Management</li>
+      <li>Service Level & KPI Optimization</li>
+      <li>Behavior Tracking & Adherence Analysis</li>
+      <li>Client-Focused Operational Support</li>
+      <li>Cross-Functional Collaboration</li>
+      <li>Strategic Review & Post-Mortem Analysis</li>
+    </ul>
+    <h2>Professional Strengths</h2>
+    <ul>
+      <li>Strong ability to translate raw data into clear, client-ready insights</li>
+      <li>Proven experience supporting SL, OCC, adherence, and productivity metrics</li>
+      <li>Detail-oriented with excellent communication and coordination skills</li>
+      <li>Proactive, adaptable, and effective in fast-paced, high-pressure environments</li>
+    </ul>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta reveal">
+    <h2>Ready to Collaborate?</h2>
+    <p>Let's connect and take your data insights to the next level.</p>
+    <a href="mailto:fatimabangalan@gmail.com">Hire Me</a>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    &copy; 2026 Fatima Bangalan. All Rights Reserved.
+  </footer>
+
+  <!-- Scroll Reveal Script -->
+  <script>
+    window.addEventListener('scroll', () => {
+      document.querySelectorAll('.reveal').forEach(el => {
+        const top = el.getBoundingClientRect().top;
+        if(top < window.innerHeight - 100) {
+          el.classList.add('active');
+        }
+      });
+    });
+  </script>
+</body>
+</html>
